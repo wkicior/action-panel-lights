@@ -1,0 +1,22 @@
+{
+  "panels": [
+    { "id": "REPLACE_DEVICE_ID", "ip": "192.168.1.50", "local_key": "REPLACE_LOCAL_KEY", "version": 3.3 }
+  ],
+  "breathe": false,
+  "idle_off": false,
+  "colors": {
+    "busy":    [255, 0, 0],
+    "waiting": [255, 170, 0],
+    "done":    [0, 255, 0],
+    "idle":    [255, 255, 255]
+  },
+  "timing": {
+    "timeout_s": 2,
+    "poll_s": 0.25,
+    "resend_s": 3,
+    "idle_shutdown_s": 180,
+    "breathe_period_s": 6,
+    "breathe_min_pct": 4,
+    "breathe_max_pct": 55
+  }
+}

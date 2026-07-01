@@ -1,0 +1,17 @@
+# our app config (contains local_key)
+claude-lights.json
+# tinytuya wizard output written to ./devices.json (byproduct, also has the key)
+devices.json
+*.log
+*.pid
+__pycache__/
+.venv/
+
+# tinytuya wizard output — all contain secrets (local key / API key+secret)
+tinytuya.json
+tuya-raw.json
+tuya-wizard-devices.json
+snapshot.json
+
+# per-machine Claude Code local settings (permission grants, etc.)
+.claude/settings.local.json
